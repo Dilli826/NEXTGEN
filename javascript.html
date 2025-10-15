@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>javascript events and handlers</title>
+    </head>
+    <body>
+        <h1 id="pagetitile">click on me</h1>
+        <button id="mybutton">hover_over me</button>
+        <script>
+            function handleclick(){
+                alert("you clicked");
+            } 
+            function handleMouseout(){
+                console.log("Mouse out of thebutton");
+            }
+            function handlepageload(){
+                console.log("page is fully loaded")
+            }
+            let pagetitile=Document.getElementById("pageTitle")
+        </script>
+    </body>
+
+</html>
